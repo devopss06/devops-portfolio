@@ -33,8 +33,8 @@ This repo will include the following sections:
 
 ## Contact
 If you want to connect or collaborate, feel free to reach out:
-Email: palgavali50gmail.com
-GitHub: 
+Email:palgavali50@gmail.com
+GitHub:https://github.com/devopss06
 
 
  I will keep updating this repo as my learning continues.
